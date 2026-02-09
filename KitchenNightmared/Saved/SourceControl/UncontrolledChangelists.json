@@ -5,6 +5,9 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/chard/OneDrive/Documents/Unreal Projects/University_Y1_KitchenNightmared/KitchenNightmared/Content/Hunter/FirstPerson/Input/IMC_Default.uasset",
+				"C:/Users/chard/OneDrive/Documents/Unreal Projects/University_Y1_KitchenNightmared/KitchenNightmared/Content/Hunter/FirstPerson/Input/Actions/IA_Sprint.uasset",
+				"C:/Users/chard/OneDrive/Documents/Unreal Projects/University_Y1_KitchenNightmared/KitchenNightmared/Content/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
 				"C:/Users/antho/OneDrive/Documents/Unreal Projects/KitchenNightmared/Content/LevelPrototyping/Meshes/SM_Cylinder.uasset",
 				"C:/Users/antho/OneDrive/Documents/Unreal Projects/KitchenNightmared/Content/LevelPrototyping/Materials/MI_PrototypeGrid_Gray_02.uasset",
 				"C:/Users/antho/OneDrive/Documents/Unreal Projects/KitchenNightmared/Content/FPWeapon/Textures/T_Pistol_Masks.uasset",
