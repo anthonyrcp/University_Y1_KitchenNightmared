@@ -1660,3 +1660,538 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.09-11.23.47:670][800]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.02.09-11.23.47:670][800]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.02.09-11.23.47:670][800]AssetCheck: /Game/Keiran/Levels/Keiran_Sublevel Validating asset
+[2026.02.09-11.26.06:006][623]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 710.247864
+[2026.02.09-11.26.07:005][626]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.09-11.26.07:005][626]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 710.911316, Update Interval: 330.901825
+[2026.02.09-11.27.29:599][177]Cmd: SELECT NONE
+[2026.02.09-11.28.01:049][882]LogSlate: Window 'Pick Parent Class' being destroyed
+[2026.02.09-11.28.01:060][882]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2026.02.09-11.28.01:068][882]LogContentBrowser: Creating deferred item: NewBlueprint
+[2026.02.09-11.28.01:080][883]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2026.02.09-11.28.11:362][198]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_
+[2026.02.09-11.28.11:372][198]LogContentBrowser: End creating deferred item NewBlueprint
+[2026.02.09-11.28.14:060][348]LogContentBrowser: Attempting asset rename: BP_ -> BP_
+[2026.02.09-11.28.20:205][710]LogContentBrowser: Attempting asset rename: BP_ -> BP_Fridge
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.BP_Fridge:UserConstructionScript.K2Node_FunctionEntry_0' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.SKEL_BP_Fridge_C:UserConstructionScript' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.SKEL_BP_Fridge_C' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.BP_Fridge:EventGraph.K2Node_Event_0' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.BP_Fridge:EventGraph.K2Node_Event_1' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogMetaData: Removing '/Game/Keiran/Blueprints/BP_Fridge.BP_Fridge:EventGraph.K2Node_Event_2' ref from Metadata '/Game/Keiran/Blueprints/BP_.PackageMetaData'
+[2026.02.09-11.28.20:343][710]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.28.20:343][710]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Keiran/Blueprints/BP_Fridge] ([2] browsable assets)...
+[2026.02.09-11.28.20:344][710]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Fridge]
+[2026.02.09-11.28.20:347][710]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Fridge
+[2026.02.09-11.28.20:347][710]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_FridgeF2A399F34D1B37FB24A5E7ACC39578C9.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Fridge.uasset'
+[2026.02.09-11.28.20:352][710]LogFileHelpers: InternalPromptForCheckoutAndSave took 9.476 ms (total: 365.369 ms)
+[2026.02.09-11.28.20:382][710]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.02.09-11.28.20:400][710]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.02.09-11.28.20:414][710]LogUObjectHash: Compacting FUObjectHashTables data took   0.41ms
+[2026.02.09-11.28.20:518][710]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.28.20:519][710]LogContentValidation: Enabled validators:
+[2026.02.09-11.28.20:519][710]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.28.20:519][710]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.28.20:519][710]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.28.20:519][710]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.28.20:519][710]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.28.20:519][710]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.28.20:519][710]AssetCheck: /Game/Keiran/Blueprints/BP_Fridge Validating asset
+[2026.02.09-11.28.21:596][773]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge
+[2026.02.09-11.28.21:596][773]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_4
+[2026.02.09-11.28.27:901][111]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2026.02.09-11.29.25:546][214]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.02.09-11.29.27:725][332]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.29.27:834][332]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Keiran/Blueprints/BP_Fridge] ([2] browsable assets)...
+[2026.02.09-11.29.27:874][332]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge]
+[2026.02.09-11.29.27:875][332]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Fridge]
+[2026.02.09-11.29.27:879][332]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Fridge
+[2026.02.09-11.29.27:880][332]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_FridgeAE6BE45F4CD749D716E56E97EBF35DF4.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Fridge.uasset'
+[2026.02.09-11.29.27:894][332]LogFileHelpers: InternalPromptForCheckoutAndSave took 168.380 ms (total: 533.749 ms)
+[2026.02.09-11.29.27:979][332]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.29.27:979][332]LogContentValidation: Enabled validators:
+[2026.02.09-11.29.27:979][332]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.29.27:979][332]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.29.27:979][332]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.29.27:979][332]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.29.27:979][332]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.29.27:979][332]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.29.27:979][332]AssetCheck: /Game/Keiran/Blueprints/BP_Fridge Validating asset
+[2026.02.09-11.29.30:616][488]LogSlate: Window 'BP_Fridge' being destroyed
+[2026.02.09-11.29.30:623][488]LogSlate: Window 'BP_Fridge' being destroyed
+[2026.02.09-11.29.30:629][488]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.29.30:630][488]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.29.30:675][488]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
+[2026.02.09-11.29.33:442][641]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.29.33:442][641]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.29.33:445][641]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_0
+[2026.02.09-11.29.33:447][641]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_0
+[2026.02.09-11.29.34:513][702]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.02.09-11.29.34:514][702]LogEditorActor: Deleted 0 Actors (0.020 secs)
+[2026.02.09-11.29.37:057][702]LogSlate: Window 'Actor Placement Warning' being destroyed
+[2026.02.09-11.29.37:067][702]Message dialog closed, result: Cancel, title: Actor Placement Warning, text: The actor will be placed outside the bounds of the current level. Continue?
+[2026.02.09-11.29.44:936][161]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.29.44:936][161]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.29.44:938][161]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_1
+[2026.02.09-11.29.44:940][161]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_1
+[2026.02.09-11.29.45:738][207]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.02.09-11.29.45:740][207]LogEditorActor: Deleted 0 Actors (0.021 secs)
+[2026.02.09-11.29.50:321][207]LogSlate: Window 'Actor Placement Warning' being destroyed
+[2026.02.09-11.29.50:333][207]Message dialog closed, result: Cancel, title: Actor Placement Warning, text: The actor will be placed outside the bounds of the current level. Continue?
+[2026.02.09-11.30.05:879][ 81]Cmd: SELECT NONE
+[2026.02.09-11.30.16:515][680]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.30.16:515][680]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.30.16:518][680]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_2
+[2026.02.09-11.30.16:521][680]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_2
+[2026.02.09-11.30.19:726][864]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.02.09-11.30.19:729][864]LogEditorActor: Deleted 0 Actors (0.023 secs)
+[2026.02.09-11.30.22:574][864]LogSlate: Window 'Actor Placement Warning' being destroyed
+[2026.02.09-11.30.22:590][864]Message dialog closed, result: Ok, title: Actor Placement Warning, text: The actor will be placed outside the bounds of the current level. Continue?
+[2026.02.09-11.30.22:590][864]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.30.22:590][864]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge_C
+[2026.02.09-11.30.22:595][864]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_3
+[2026.02.09-11.30.22:598][864]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge as actor: BP_Fridge_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Fridge_C_3
+[2026.02.09-11.31.38:175][ 36]Cmd: SELECT NONE
+[2026.02.09-11.31.43:078][293]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1047.320435
+[2026.02.09-11.31.43:301][307]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.09-11.31.43:301][307]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1047.528076, Update Interval: 359.829712
+[2026.02.09-11.33.47:827][417]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.02.09-11.33.47:837][417]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Keiran/Levels/Keiran_Sublevel_Auto1
+[2026.02.09-11.33.47:837][417]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/Keiran_Sublevel_Auto14EBBB51D41AB383D79966FA69C5CD599.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/Autosaves/Game/Keiran/Levels/Keiran_Sublevel_Auto1.umap'
+[2026.02.09-11.33.47:838][417]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/MasterLevel' took 0.046
+[2026.02.09-11.33.47:838][417]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.046
+[2026.02.09-11.34.48:359][710]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C
+[2026.02.09-11.34.48:359][710]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C
+[2026.02.09-11.34.48:364][710]LogActorFactory: Actor Factory spawned Blueprint /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter as actor: BP_FirstPersonCharacter_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_FirstPersonCharacter_C_0
+[2026.02.09-11.34.48:366][710]LogActorFactory: Actor Factory spawned Blueprint /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter as actor: BP_FirstPersonCharacter_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_FirstPersonCharacter_C_0
+[2026.02.09-11.34.49:386][766]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2026.02.09-11.34.49:387][766]LogEditorActor: Deleted 0 Actors (0.020 secs)
+[2026.02.09-11.34.49:394][766]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C
+[2026.02.09-11.34.49:394][766]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C
+[2026.02.09-11.34.49:401][766]LogActorFactory: Actor Factory spawned Blueprint /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter as actor: BP_FirstPersonCharacter_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_FirstPersonCharacter_C_1
+[2026.02.09-11.34.49:403][766]LogActorFactory: Actor Factory spawned Blueprint /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter as actor: BP_FirstPersonCharacter_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_FirstPersonCharacter_C_1
+[2026.02.09-11.35.02:585][500]Cmd: SELECT NONE
+[2026.02.09-11.35.16:258][ 73]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.09-11.35.16:268][ 73]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.09-11.35.16:275][ 73]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.02.09-11.35.16:275][ 73]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.02.09-11.35.16:275][ 73]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.35.16:278][ 73]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003637s)
+[2026.02.09-11.35.16:278][ 73]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MasterLevel.MasterLevel to /Game/UEDPIE_0_MasterLevel.MasterLevel (0.003719s)
+[2026.02.09-11.35.16:302][ 73]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.02.09-11.35.16:304][ 73]LogChaosDD: Creating Chaos Debug Draw Scene for world MasterLevel
+[2026.02.09-11.35.16:306][ 73]LogPlayLevel: PIE: World Init took: (0.001732s)
+[2026.02.09-11.35.16:307][ 73]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.09-11.35.16:307][ 73]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.02.09-11.35.16:307][ 73]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.09-11.35.16:307][ 73]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.09-11.35.16:307][ 73]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.09-11.35.16:307][ 73]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.09-11.35.16:310][ 73]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.09-11.35.16:324][ 73]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Goodmans Metallic ANC TWS 1)
+[2026.02.09-11.35.16:324][ 73]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.09-11.35.16:324][ 73]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.09-11.35.16:324][ 73]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.09-11.35.16:325][ 73]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.02.09-11.35.16:325][ 73]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.02.09-11.35.16:329][ 73]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.02.09-11.35.16:329][ 73]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2026.02.09-11.35.16:329][ 73]LogInit: FAudioDevice initialized with ID 2.
+[2026.02.09-11.35.16:329][ 73]LogAudio: Display: Audio Device (ID: 2) registered with world 'MasterLevel'.
+[2026.02.09-11.35.16:329][ 73]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.02.09-11.35.16:331][ 73]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.02.09-11.35.16:332][ 73]LogWorld: Bringing World /Game/UEDPIE_0_MasterLevel.MasterLevel up for play (max tick rate 60) at 2026.02.09-11.35.16
+[2026.02.09-11.35.16:333][ 73]LogWorld: Bringing up level for play took: 0.000789
+[2026.02.09-11.35.16:335][ 73]LogOnline: OSS: Created online subsystem instance for: :Context_7
+[2026.02.09-11.35.16:340][ 73]PIE: Server logged in
+[2026.02.09-11.35.16:341][ 73]PIE: Play in editor total start time 0.075 seconds.
+[2026.02.09-11.35.20:129][291]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.35.20:129][291]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.35.20:129][291]LogWorld: UWorld::CleanupWorld for MasterLevel, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.35.20:130][291]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.35.20:137][291]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.09-11.35.20:142][291]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.35.20:186][291]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.02.09-11.35.20:187][291]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.02.09-11.35.20:187][291]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2026.02.09-11.35.20:190][291]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2
+[2026.02.09-11.35.20:204][291]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.35.20:208][291]LogUObjectHash: Compacting FUObjectHashTables data took   2.37ms
+[2026.02.09-11.35.20:245][292]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.02.09-11.35.41:035][479]Cmd: SELECT NONE
+[2026.02.09-11.35.41:097][480]LogShaderCompilers: Display: ================================================
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Total job queries 11,627, among them cache hits 8 (0.07%), DDC hits 0 (0.00%), Duplicates 2,682 (23.07%)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Tracking 8,937 distinct input hashes that result in 8,453 distinct outputs (94.58%)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: RAM used: 6.35 MiB of 1.60 GiB budget. Usage: 0.39%
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Shaders Compiled: 8,937
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Jobs assigned 8,937, completed 8,937 (100%)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Average time worker was idle: 6.56 s
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Time job spent in pending queue: average 609.95 s, longest 1417.89 s
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Job execution time: average 12.76 s, max 362.47 s
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Job life time (pending + execution): average 622.71 s, max 1419.04
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Shader code size: average 14.314 KiB, min 1.16 KiB, max 330.166 KiB
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 1466.04 s
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.16%
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Jobs were issued in 962 batches (only local compilation was used), average 9.29 jobs/batch
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Average processing rate: 6.10 jobs/sec
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Total thread time: 11,323.972 s
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Total thread preprocess time: 325.555 s
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Percentage time preprocessing: 2.87%
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Effective parallelization: 7.72 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display:                                          FTSRRejectShadingCS (compiled   27 times, average 61.52 sec, max 214.03 sec, min 4.21 sec)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display:                                               FPathTracingRG (compiled    1 times, average 51.73 sec, max 51.73 sec, min 51.73 sec)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display:                                   FSSDTemporalAccumulationCS (compiled   10 times, average 23.33 sec, max 30.83 sec, min 7.59 sec)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display:                                    FRayTracingPrimaryRaysRGS (compiled    2 times, average 10.23 sec, max 10.66 sec, min 9.80 sec)
+[2026.02.09-11.35.41:098][480]LogShaderCompilers: Display:                                    FSSDSpatialAccumulationCS (compiled   33 times, average 8.92 sec, max 22.15 sec, min 2.75 sec)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display:                                          FTSRRejectShadingCS - 14.67% of total time (compiled   27 times, average 61.52 sec, max 214.03 sec, min 4.21 sec)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display:                                             FDeferredLightPS - 11.70% of total time (compiled  454 times, average 2.92 sec, max 7.37 sec, min 0.93 sec)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 7.86% of total time (compiled  260 times, average 3.42 sec, max 9.97 sec, min 0.01 sec)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display:                              FVolumetricFogLightScatteringCS - 7.41% of total time (compiled  480 times, average 1.75 sec, max 4.75 sec, min 0.20 sec)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display:                                                FOcclusionRGS - 5.04% of total time (compiled  192 times, average 2.98 sec, max 7.05 sec, min 0.40 sec)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: === Material stats ===
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Materials Translated:    131
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Material Total Translate Time: 0.21 s
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Material Translation Only: 0.08 s (38%)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.02.09-11.35.41:099][480]LogShaderCompilers: Display: ================================================
+[2026.02.09-11.35.47:676][819]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.09-11.35.47:697][819]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.35.47:699][819]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002129s)
+[2026.02.09-11.35.47:699][819]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MasterLevel.MasterLevel to /Game/UEDPIE_0_MasterLevel.MasterLevel (0.002184s)
+[2026.02.09-11.35.47:737][819]LogUObjectHash: Compacting FUObjectHashTables data took   1.99ms
+[2026.02.09-11.35.47:738][819]LogChaosDD: Creating Chaos Debug Draw Scene for world MasterLevel
+[2026.02.09-11.35.47:740][819]LogPlayLevel: PIE: World Init took: (0.001338s)
+[2026.02.09-11.35.47:740][819]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.09-11.35.47:741][819]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.02.09-11.35.47:741][819]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.09-11.35.47:741][819]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.09-11.35.47:741][819]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.09-11.35.47:741][819]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.09-11.35.47:743][819]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.09-11.35.47:755][819]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Goodmans Metallic ANC TWS 1)
+[2026.02.09-11.35.47:755][819]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.09-11.35.47:755][819]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.09-11.35.47:755][819]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.09-11.35.47:755][819]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.02.09-11.35.47:755][819]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.02.09-11.35.47:758][819]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.02.09-11.35.47:758][819]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.02.09-11.35.47:758][819]LogInit: FAudioDevice initialized with ID 3.
+[2026.02.09-11.35.47:758][819]LogAudio: Display: Audio Device (ID: 3) registered with world 'MasterLevel'.
+[2026.02.09-11.35.47:758][819]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.02.09-11.35.47:760][819]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.02.09-11.35.47:761][819]LogWorld: Bringing World /Game/UEDPIE_0_MasterLevel.MasterLevel up for play (max tick rate 60) at 2026.02.09-11.35.47
+[2026.02.09-11.35.47:761][819]LogWorld: Bringing up level for play took: 0.000607
+[2026.02.09-11.35.47:763][819]LogOnline: OSS: Created online subsystem instance for: :Context_8
+[2026.02.09-11.35.47:766][819]PIE: Server logged in
+[2026.02.09-11.35.47:767][819]PIE: Play in editor total start time 0.091 seconds.
+[2026.02.09-11.35.50:497][977]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.35.50:498][977]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.35.50:498][977]LogWorld: UWorld::CleanupWorld for MasterLevel, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.35.50:498][977]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.35.50:504][977]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.09-11.35.50:509][977]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.35.50:552][977]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.35.50:552][977]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.02.09-11.35.50:553][977]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.02.09-11.35.50:556][977]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3
+[2026.02.09-11.35.50:567][977]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2026.02.09-11.35.50:643][978]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2026.02.09-11.36.01:057][584]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.36.01:161][584]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2026.02.09-11.36.01:166][584]LogSavePackage: Moving output files for package: /Game/Keiran/Levels/Keiran_Sublevel
+[2026.02.09-11.36.01:168][584]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/Keiran_Sublevel49BE075E4F9F2756E397A5950DED29D0.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Levels/Keiran_Sublevel.umap'
+[2026.02.09-11.36.01:169][584]LogFileHelpers: Saving map 'Keiran_Sublevel' took 0.034
+[2026.02.09-11.36.01:187][584]LogFileHelpers: InternalPromptForCheckoutAndSave took 130.192 ms (total: 663.942 ms)
+[2026.02.09-11.36.01:268][584]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.36.01:268][584]LogContentValidation: Enabled validators:
+[2026.02.09-11.36.01:268][584]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.36.01:268][584]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.36.01:268][584]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.36.01:269][584]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.36.01:269][584]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.36.01:269][584]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.36.01:269][584]AssetCheck: /Game/Keiran/Levels/Keiran_Sublevel Validating asset
+[2026.02.09-11.36.28:536][160]Cmd: SELECT NONE
+[2026.02.09-11.36.40:067][820]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.09-11.36.40:107][820]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.36.40:111][820]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003941s)
+[2026.02.09-11.36.40:111][820]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MasterLevel.MasterLevel to /Game/UEDPIE_0_MasterLevel.MasterLevel (0.004052s)
+[2026.02.09-11.36.40:140][820]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.02.09-11.36.40:142][820]LogChaosDD: Creating Chaos Debug Draw Scene for world MasterLevel
+[2026.02.09-11.36.40:143][820]LogPlayLevel: PIE: World Init took: (0.001338s)
+[2026.02.09-11.36.40:145][820]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.09-11.36.40:145][820]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.02.09-11.36.40:145][820]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.09-11.36.40:145][820]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.09-11.36.40:145][820]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.09-11.36.40:145][820]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.09-11.36.40:147][820]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.09-11.36.40:159][820]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Goodmans Metallic ANC TWS 1)
+[2026.02.09-11.36.40:159][820]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.09-11.36.40:159][820]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.09-11.36.40:159][820]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.09-11.36.40:159][820]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.02.09-11.36.40:159][820]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.02.09-11.36.40:161][820]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.02.09-11.36.40:161][820]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.02.09-11.36.40:161][820]LogInit: FAudioDevice initialized with ID 4.
+[2026.02.09-11.36.40:161][820]LogAudio: Display: Audio Device (ID: 4) registered with world 'MasterLevel'.
+[2026.02.09-11.36.40:161][820]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.02.09-11.36.40:163][820]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.02.09-11.36.40:164][820]LogWorld: Bringing World /Game/UEDPIE_0_MasterLevel.MasterLevel up for play (max tick rate 60) at 2026.02.09-11.36.40
+[2026.02.09-11.36.40:164][820]LogWorld: Bringing up level for play took: 0.000664
+[2026.02.09-11.36.40:167][820]LogOnline: OSS: Created online subsystem instance for: :Context_9
+[2026.02.09-11.36.40:169][820]PIE: Server logged in
+[2026.02.09-11.36.40:170][820]PIE: Play in editor total start time 0.103 seconds.
+[2026.02.09-11.36.44:319][ 63]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.36.44:319][ 63]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.36.44:319][ 63]LogWorld: UWorld::CleanupWorld for MasterLevel, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.36.44:319][ 63]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.36.44:327][ 63]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.09-11.36.44:332][ 63]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.36.44:351][ 63]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.36.44:351][ 63]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.02.09-11.36.44:352][ 63]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.02.09-11.36.44:355][ 63]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4
+[2026.02.09-11.36.44:364][ 63]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2026.02.09-11.36.44:439][ 64]LogPlayLevel: Display: Destroying online subsystem :Context_9
+[2026.02.09-11.36.51:775][468]Cmd: SELECT NONE
+[2026.02.09-11.36.57:400][770]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.09-11.36.57:400][770]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.36.57:402][770]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002306s)
+[2026.02.09-11.36.57:402][770]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MasterLevel.MasterLevel to /Game/UEDPIE_0_MasterLevel.MasterLevel (0.002349s)
+[2026.02.09-11.36.57:421][770]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2026.02.09-11.36.57:422][770]LogChaosDD: Creating Chaos Debug Draw Scene for world MasterLevel
+[2026.02.09-11.36.57:423][770]LogPlayLevel: PIE: World Init took: (0.001210s)
+[2026.02.09-11.36.57:424][770]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.09-11.36.57:424][770]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.02.09-11.36.57:424][770]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.09-11.36.57:424][770]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.09-11.36.57:424][770]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.09-11.36.57:424][770]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.09-11.36.57:426][770]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.09-11.36.57:437][770]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Goodmans Metallic ANC TWS 1)
+[2026.02.09-11.36.57:437][770]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.09-11.36.57:437][770]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.09-11.36.57:437][770]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.09-11.36.57:438][770]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2026.02.09-11.36.57:438][770]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.02.09-11.36.57:441][770]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.02.09-11.36.57:441][770]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2026.02.09-11.36.57:441][770]LogInit: FAudioDevice initialized with ID 5.
+[2026.02.09-11.36.57:441][770]LogAudio: Display: Audio Device (ID: 5) registered with world 'MasterLevel'.
+[2026.02.09-11.36.57:441][770]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2026.02.09-11.36.57:443][770]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.02.09-11.36.57:444][770]LogWorld: Bringing World /Game/UEDPIE_0_MasterLevel.MasterLevel up for play (max tick rate 60) at 2026.02.09-11.36.57
+[2026.02.09-11.36.57:444][770]LogWorld: Bringing up level for play took: 0.000621
+[2026.02.09-11.36.57:447][770]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2026.02.09-11.36.57:449][770]PIE: Server logged in
+[2026.02.09-11.36.57:450][770]PIE: Play in editor total start time 0.05 seconds.
+[2026.02.09-11.37.00:838][967]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.37.00:838][967]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.37.00:838][967]LogWorld: UWorld::CleanupWorld for MasterLevel, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.37.00:838][967]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.37.00:844][967]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.09-11.37.00:847][967]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.37.00:879][967]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.37.00:879][967]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2026.02.09-11.37.00:879][967]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.02.09-11.37.00:882][967]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5
+[2026.02.09-11.37.00:892][967]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2026.02.09-11.37.00:951][968]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.02.09-11.37.02:493][ 58]Cmd: SELECT NONE
+[2026.02.09-11.37.54:518][840]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1418.768677
+[2026.02.09-11.37.54:700][852]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.09-11.37.54:700][852]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1418.937256, Update Interval: 318.851288
+[2026.02.09-11.38.08:888][679]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.09-11.38.08:888][679]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.38.08:891][679]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002557s)
+[2026.02.09-11.38.08:891][679]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MasterLevel.MasterLevel to /Game/UEDPIE_0_MasterLevel.MasterLevel (0.002602s)
+[2026.02.09-11.38.08:917][679]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2026.02.09-11.38.08:918][679]LogChaosDD: Creating Chaos Debug Draw Scene for world MasterLevel
+[2026.02.09-11.38.08:919][679]LogPlayLevel: PIE: World Init took: (0.001290s)
+[2026.02.09-11.38.08:920][679]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.09-11.38.08:920][679]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.02.09-11.38.08:920][679]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.09-11.38.08:920][679]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.09-11.38.08:920][679]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.09-11.38.08:920][679]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.09-11.38.08:922][679]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.09-11.38.08:934][679]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Goodmans Metallic ANC TWS 1)
+[2026.02.09-11.38.08:934][679]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.09-11.38.08:934][679]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.09-11.38.08:935][679]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.09-11.38.08:936][679]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.02.09-11.38.08:936][679]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.02.09-11.38.08:938][679]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.02.09-11.38.08:938][679]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.02.09-11.38.08:938][679]LogInit: FAudioDevice initialized with ID 6.
+[2026.02.09-11.38.08:938][679]LogAudio: Display: Audio Device (ID: 6) registered with world 'MasterLevel'.
+[2026.02.09-11.38.08:938][679]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.02.09-11.38.08:941][679]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.02.09-11.38.08:942][679]LogWorld: Bringing World /Game/UEDPIE_0_MasterLevel.MasterLevel up for play (max tick rate 60) at 2026.02.09-11.38.08
+[2026.02.09-11.38.08:942][679]LogWorld: Bringing up level for play took: 0.000668
+[2026.02.09-11.38.08:945][679]LogOnline: OSS: Created online subsystem instance for: :Context_11
+[2026.02.09-11.38.08:947][679]PIE: Server logged in
+[2026.02.09-11.38.08:948][679]PIE: Play in editor total start time 0.061 seconds.
+[2026.02.09-11.38.11:418][820]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.38.11:418][820]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.38.11:418][820]LogWorld: UWorld::CleanupWorld for MasterLevel, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.38.11:418][820]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.38.11:424][820]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.09-11.38.11:428][820]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.38.11:443][820]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.38.11:443][820]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.02.09-11.38.11:443][820]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2026.02.09-11.38.11:446][820]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6
+[2026.02.09-11.38.11:450][820]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2026.02.09-11.38.11:570][821]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2026.02.09-11.38.14:069][966]Cmd: SELECT NONE
+[2026.02.09-11.38.33:253][ 63]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge
+[2026.02.09-11.38.33:254][ 63]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_6
+[2026.02.09-11.38.33:671][ 63]LogSlate: Took 0.002670 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.02.09-11.38.39:834][400]LogSlate: Window 'BP_Fridge' being destroyed
+[2026.02.09-11.38.39:851][400]LogSlate: Window 'BP_Fridge' being destroyed
+[2026.02.09-11.38.39:897][400]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.38.39:897][400]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.38.39:957][400]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.02.09-11.38.41:991][515]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Oven.BP_Oven
+[2026.02.09-11.38.41:991][515]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_7
+[2026.02.09-11.38.45:593][698]LogSlate: Window 'BP_Oven' being destroyed
+[2026.02.09-11.38.45:600][698]LogSlate: Window 'BP_Oven' being destroyed
+[2026.02.09-11.38.45:635][698]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.38.45:637][698]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.38.45:686][698]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.02.09-11.39.10:490][106]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.02.09-11.39.10:490][106]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.02.09-11.39.10:490][106]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.StaticMeshActor_0
+[2026.02.09-11.39.10:491][106]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.StaticMeshActor_0
+[2026.02.09-11.39.11:686][175]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.02.09-11.39.11:687][175]LogEditorActor: Deleted 0 Actors (0.021 secs)
+[2026.02.09-11.39.11:694][175]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.02.09-11.39.11:694][175]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.02.09-11.39.11:696][175]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.StaticMeshActor_1
+[2026.02.09-11.39.11:696][175]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.StaticMeshActor_1
+[2026.02.09-11.39.17:440][505]Cmd: SELECT NONE
+[2026.02.09-11.39.22:090][779]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.02.09-11.39.22:098][779]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.02.09-11.39.22:136][779]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.39.22:138][779]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002120s)
+[2026.02.09-11.39.22:138][779]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MasterLevel.MasterLevel to /Game/UEDPIE_0_MasterLevel.MasterLevel (0.002186s)
+[2026.02.09-11.39.22:175][779]LogUObjectHash: Compacting FUObjectHashTables data took   2.90ms
+[2026.02.09-11.39.22:178][779]LogChaosDD: Creating Chaos Debug Draw Scene for world MasterLevel
+[2026.02.09-11.39.22:182][779]LogPlayLevel: PIE: World Init took: (0.003279s)
+[2026.02.09-11.39.22:183][779]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.02.09-11.39.22:183][779]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.02.09-11.39.22:183][779]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.02.09-11.39.22:183][779]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.02.09-11.39.22:184][779]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.02.09-11.39.22:184][779]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.02.09-11.39.22:188][779]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.02.09-11.39.22:209][779]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Goodmans Metallic ANC TWS 1)
+[2026.02.09-11.39.22:209][779]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.02.09-11.39.22:209][779]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.02.09-11.39.22:209][779]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.02.09-11.39.22:210][779]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2026.02.09-11.39.22:210][779]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.02.09-11.39.22:213][779]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.02.09-11.39.22:213][779]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2026.02.09-11.39.22:213][779]LogInit: FAudioDevice initialized with ID 7.
+[2026.02.09-11.39.22:213][779]LogAudio: Display: Audio Device (ID: 7) registered with world 'MasterLevel'.
+[2026.02.09-11.39.22:213][779]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.02.09-11.39.22:216][779]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.02.09-11.39.22:217][779]LogWorld: Bringing World /Game/UEDPIE_0_MasterLevel.MasterLevel up for play (max tick rate 60) at 2026.02.09-11.39.22
+[2026.02.09-11.39.22:218][779]LogWorld: Bringing up level for play took: 0.000872
+[2026.02.09-11.39.22:220][779]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.02.09-11.39.22:224][779]PIE: Server logged in
+[2026.02.09-11.39.22:225][779]PIE: Play in editor total start time 0.128 seconds.
+[2026.02.09-11.39.24:597][912]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.39.24:597][912]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MasterLevel
+[2026.02.09-11.39.24:597][912]LogWorld: UWorld::CleanupWorld for MasterLevel, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.39.24:598][912]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.39.24:604][912]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.02.09-11.39.24:610][912]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.39.24:653][912]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.02.09-11.39.24:653][912]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.02.09-11.39.24:653][912]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2026.02.09-11.39.24:656][912]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7
+[2026.02.09-11.39.24:666][912]LogUObjectHash: Compacting FUObjectHashTables data took   2.82ms
+[2026.02.09-11.39.24:704][913]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.02.09-11.39.26:779][ 23]Cmd: DELETE
+[2026.02.09-11.39.26:779][ 23]Cmd: ACTOR DELETE
+[2026.02.09-11.39.26:784][ 23]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.02.09-11.39.26:820][ 23]LogUObjectHash: Compacting FUObjectHashTables data took   1.69ms
+[2026.02.09-11.39.26:822][ 23]LogEditorActor: Deleted 1 Actors (0.043 secs)
+[2026.02.09-11.40.03:820][503]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.40.03:930][503]LogUObjectHash: Compacting FUObjectHashTables data took   0.40ms
+[2026.02.09-11.40.03:935][503]LogSavePackage: Moving output files for package: /Game/Keiran/Levels/Keiran_Sublevel
+[2026.02.09-11.40.03:936][503]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/Keiran_SublevelF1C8EDBD49385FF66921F1ACF0F630EE.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Levels/Keiran_Sublevel.umap'
+[2026.02.09-11.40.03:938][503]LogFileHelpers: Saving map 'Keiran_Sublevel' took 0.020
+[2026.02.09-11.40.03:955][503]LogFileHelpers: InternalPromptForCheckoutAndSave took 135.606 ms (total: 799.548 ms)
+[2026.02.09-11.40.04:038][503]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.40.04:038][503]LogContentValidation: Enabled validators:
+[2026.02.09-11.40.04:038][503]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.40.04:038][503]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.40.04:038][503]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.40.04:038][503]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.40.04:038][503]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.40.04:038][503]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.40.04:038][503]AssetCheck: /Game/Keiran/Levels/Keiran_Sublevel Validating asset
+[2026.02.09-11.40.40:019][447]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.40.40:132][447]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.02.09-11.40.40:137][447]LogSavePackage: Moving output files for package: /Game/Keiran/Levels/Keiran_Sublevel
+[2026.02.09-11.40.40:138][447]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/Keiran_Sublevel310EFF0841C6A542EA8D26A68952A8D3.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Levels/Keiran_Sublevel.umap'
+[2026.02.09-11.40.40:140][447]LogFileHelpers: Saving map 'Keiran_Sublevel' took 0.030
+[2026.02.09-11.40.40:155][447]LogFileHelpers: InternalPromptForCheckoutAndSave took 135.799 ms (total: 935.347 ms)
+[2026.02.09-11.40.40:220][447]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.40.40:220][447]LogContentValidation: Enabled validators:
+[2026.02.09-11.40.40:220][447]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.40.40:220][447]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.40.40:220][447]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.40.40:220][447]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.40.40:220][447]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.40.40:220][447]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.40.40:220][447]AssetCheck: /Game/Keiran/Levels/Keiran_Sublevel Validating asset
