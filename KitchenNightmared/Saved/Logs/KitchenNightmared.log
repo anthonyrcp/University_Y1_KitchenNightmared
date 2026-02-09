@@ -2902,3 +2902,198 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.02.09-11.48.19:387][782]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.02.09-11.48.19:387][782]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.02.09-11.48.19:387][782]AssetCheck: /Game/Keiran/Levels/Keiran_Sublevel Validating asset
+[2026.02.09-11.49.10:814][206]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2095.057861
+[2026.02.09-11.49.11:812][209]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.09-11.49.11:814][209]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2095.724121, Update Interval: 307.417816
+[2026.02.09-11.49.25:317][593]LogSlate: Window 'Pick Parent Class' being destroyed
+[2026.02.09-11.49.25:327][593]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2026.02.09-11.49.25:335][593]LogContentBrowser: Creating deferred item: NewBlueprint
+[2026.02.09-11.49.25:347][594]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2026.02.09-11.49.32:765][ 33]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_Freezer
+[2026.02.09-11.49.32:773][ 33]LogContentBrowser: End creating deferred item NewBlueprint
+[2026.02.09-11.49.34:677][141]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer
+[2026.02.09-11.49.34:678][141]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_10
+[2026.02.09-11.49.41:512][493]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_11
+[2026.02.09-11.49.58:874][363]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.02.09-11.49.59:795][401]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.49.59:918][401]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Keiran/Blueprints/BP_Freezer] ([2] browsable assets)...
+[2026.02.09-11.49.59:929][401]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer]
+[2026.02.09-11.49.59:929][401]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Freezer]
+[2026.02.09-11.49.59:935][401]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Freezer
+[2026.02.09-11.49.59:935][401]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_Freezer4FDE52784F08755DCFCAD7B7C741651F.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Freezer.uasset'
+[2026.02.09-11.49.59:954][401]LogFileHelpers: InternalPromptForCheckoutAndSave took 159.357 ms (total: 1.32 sec)
+[2026.02.09-11.50.00:049][401]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.50.00:049][401]LogContentValidation: Enabled validators:
+[2026.02.09-11.50.00:049][401]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.50.00:049][401]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.50.00:049][401]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.50.00:049][401]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.50.00:049][401]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.50.00:049][401]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.50.00:049][401]AssetCheck: /Game/Keiran/Blueprints/BP_Freezer Validating asset
+[2026.02.09-11.50.06:466][760]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer_C
+[2026.02.09-11.50.06:466][760]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer_C
+[2026.02.09-11.50.06:467][760]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer as actor: BP_Freezer_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Freezer_C_0
+[2026.02.09-11.50.06:469][760]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer as actor: BP_Freezer_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Freezer_C_0
+[2026.02.09-11.50.08:111][852]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2026.02.09-11.50.08:114][852]LogEditorActor: Deleted 0 Actors (0.033 secs)
+[2026.02.09-11.50.08:121][852]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer_C
+[2026.02.09-11.50.08:121][852]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer_C
+[2026.02.09-11.50.08:123][852]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer as actor: BP_Freezer_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Freezer_C_1
+[2026.02.09-11.50.08:125][852]LogActorFactory: Actor Factory spawned Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer as actor: BP_Freezer_C /Game/Keiran/Levels/Keiran_Sublevel.Keiran_Sublevel:PersistentLevel.BP_Freezer_C_1
+[2026.02.09-11.51.14:598][250]LogDerivedDataCache: C:/Users/kiera/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.02.09-11.51.48:260][945]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.02.09-11.51.49:540][  7]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.51.49:642][  7]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Keiran/Blueprints/BP_Freezer] ([2] browsable assets)...
+[2026.02.09-11.51.49:654][  7]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Keiran/Blueprints/BP_Freezer.BP_Freezer]
+[2026.02.09-11.51.49:654][  7]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Freezer]
+[2026.02.09-11.51.49:658][  7]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Freezer
+[2026.02.09-11.51.49:660][  7]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_Freezer93EADC0846CD51F0567BF99B3FBC4BA1.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Freezer.uasset'
+[2026.02.09-11.51.49:674][  7]LogFileHelpers: InternalPromptForCheckoutAndSave took 134.271 ms (total: 1.45 sec)
+[2026.02.09-11.51.49:757][  7]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.51.49:757][  7]LogContentValidation: Enabled validators:
+[2026.02.09-11.51.49:757][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.51.49:757][  7]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.51.49:757][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.51.49:757][  7]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.51.49:757][  7]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.51.49:757][  7]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.51.49:758][  7]AssetCheck: /Game/Keiran/Blueprints/BP_Freezer Validating asset
+[2026.02.09-11.51.59:599][545]Cmd: SELECT NONE
+[2026.02.09-11.52.03:274][725]LogSlate: Window 'BP_Freezer' being destroyed
+[2026.02.09-11.52.03:287][725]LogSlate: Window 'BP_Freezer' being destroyed
+[2026.02.09-11.52.03:292][725]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.52.03:292][725]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.52.03:348][725]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.02.09-11.52.09:590][ 74]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge
+[2026.02.09-11.52.09:591][ 74]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_12
+[2026.02.09-11.52.49:560][189]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.02.09-11.52.50:450][240]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.52.50:552][240]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Keiran/Blueprints/BP_Fridge] ([2] browsable assets)...
+[2026.02.09-11.52.50:562][240]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Keiran/Blueprints/BP_Fridge.BP_Fridge]
+[2026.02.09-11.52.50:562][240]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Fridge]
+[2026.02.09-11.52.50:566][240]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Fridge
+[2026.02.09-11.52.50:567][240]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_Fridge4CCE1E444C7D75DBB7529AA10083F23C.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Fridge.uasset'
+[2026.02.09-11.52.50:581][240]LogFileHelpers: InternalPromptForCheckoutAndSave took 129.702 ms (total: 1.58 sec)
+[2026.02.09-11.52.50:662][240]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.52.50:662][240]LogContentValidation: Enabled validators:
+[2026.02.09-11.52.50:662][240]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.52.50:662][240]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.52.50:662][240]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.52.50:662][240]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.52.50:662][240]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.52.50:662][240]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.52.50:663][240]AssetCheck: /Game/Keiran/Blueprints/BP_Fridge Validating asset
+[2026.02.09-11.52.51:554][293]LogSlate: Window 'BP_Fridge' being destroyed
+[2026.02.09-11.52.51:568][293]LogSlate: Window 'BP_Fridge' being destroyed
+[2026.02.09-11.52.51:573][293]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.52.51:573][293]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.52.51:626][293]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2026.02.09-11.52.57:931][664]Cmd: SELECT NONE
+[2026.02.09-11.53.04:347][  4]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Oven.BP_Oven
+[2026.02.09-11.53.04:348][  4]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_13
+[2026.02.09-11.53.41:320][891]LogShaderCompilers: Display: ================================================
+[2026.02.09-11.53.41:320][891]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.02.09-11.53.41:320][891]LogShaderCompilers: Display: Total job queries 11,648, among them cache hits 18 (0.15%), DDC hits 0 (0.00%), Duplicates 2,682 (23.03%)
+[2026.02.09-11.53.41:320][891]LogShaderCompilers: Display: Tracking 8,948 distinct input hashes that result in 8,463 distinct outputs (94.58%)
+[2026.02.09-11.53.41:320][891]LogShaderCompilers: Display: RAM used: 6.36 MiB of 1.60 GiB budget. Usage: 0.39%
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Shaders Compiled: 8,948
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Jobs assigned 8,948, completed 8,948 (100%)
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Average time worker was idle: 18.70 s
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Time job spent in pending queue: average 609.21 s, longest 1417.89 s
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Job execution time: average 12.75 s, max 362.47 s
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Job life time (pending + execution): average 621.95 s, max 1419.04
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Shader code size: average 14.305 KiB, min 1.16 KiB, max 330.166 KiB
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 1469.13 s
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.16%
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Jobs were issued in 973 batches (only local compilation was used), average 9.20 jobs/batch
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Average processing rate: 6.09 jobs/sec
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Total thread time: 11,329.475 s
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Total thread preprocess time: 326.007 s
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Percentage time preprocessing: 2.88%
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Effective parallelization: 7.71 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display:                                          FTSRRejectShadingCS (compiled   27 times, average 61.52 sec, max 214.03 sec, min 4.21 sec)
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display:                                               FPathTracingRG (compiled    1 times, average 51.73 sec, max 51.73 sec, min 51.73 sec)
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display:                                   FSSDTemporalAccumulationCS (compiled   10 times, average 23.33 sec, max 30.83 sec, min 7.59 sec)
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display:                                    FRayTracingPrimaryRaysRGS (compiled    2 times, average 10.23 sec, max 10.66 sec, min 9.80 sec)
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display:                                    FSSDSpatialAccumulationCS (compiled   33 times, average 8.92 sec, max 22.15 sec, min 2.75 sec)
+[2026.02.09-11.53.41:321][891]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display:                                          FTSRRejectShadingCS - 14.66% of total time (compiled   27 times, average 61.52 sec, max 214.03 sec, min 4.21 sec)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display:                                             FDeferredLightPS - 11.70% of total time (compiled  454 times, average 2.92 sec, max 7.37 sec, min 0.93 sec)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 7.85% of total time (compiled  260 times, average 3.42 sec, max 9.97 sec, min 0.01 sec)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display:                              FVolumetricFogLightScatteringCS - 7.41% of total time (compiled  480 times, average 1.75 sec, max 4.75 sec, min 0.20 sec)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display:                                                FOcclusionRGS - 5.04% of total time (compiled  192 times, average 2.98 sec, max 7.05 sec, min 0.40 sec)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: === Material stats ===
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: Materials Translated:    131
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: Material Total Translate Time: 0.21 s
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: Material Translation Only: 0.08 s (38%)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.02.09-11.53.41:322][891]LogShaderCompilers: Display: ================================================
+[2026.02.09-11.53.47:940][199]LogUObjectHash: Compacting FUObjectHashTables data took   1.21ms
+[2026.02.09-11.53.48:872][250]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.53.48:963][250]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Keiran/Blueprints/BP_Oven] ([2] browsable assets)...
+[2026.02.09-11.53.48:975][250]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Keiran/Blueprints/BP_Oven.BP_Oven]
+[2026.02.09-11.53.48:975][250]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Oven]
+[2026.02.09-11.53.48:981][250]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Oven
+[2026.02.09-11.53.48:982][250]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_OvenA11B74664DFA2C7FDF6D179D9801E133.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Oven.uasset'
+[2026.02.09-11.53.48:998][250]LogFileHelpers: InternalPromptForCheckoutAndSave took 124.998 ms (total: 1.71 sec)
+[2026.02.09-11.53.49:089][250]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.53.49:090][250]LogContentValidation: Enabled validators:
+[2026.02.09-11.53.49:090][250]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.53.49:090][250]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.53.49:090][250]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.53.49:090][250]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.53.49:090][250]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.53.49:090][250]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.53.49:090][250]AssetCheck: /Game/Keiran/Blueprints/BP_Oven Validating asset
+[2026.02.09-11.53.50:209][316]LogSlate: Window 'BP_Oven' being destroyed
+[2026.02.09-11.53.50:217][316]LogSlate: Window 'BP_Oven' being destroyed
+[2026.02.09-11.53.50:221][316]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.53.50:221][316]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.53.50:264][316]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.02.09-11.53.55:860][619]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Keiran/Blueprints/BP_Sink.BP_Sink
+[2026.02.09-11.53.55:861][619]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_14
+[2026.02.09-11.54.36:440][268]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2026.02.09-11.54.36:983][297]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.54.37:070][297]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Keiran/Blueprints/BP_Sink] ([2] browsable assets)...
+[2026.02.09-11.54.37:080][297]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/Keiran/Blueprints/BP_Sink.BP_Sink]
+[2026.02.09-11.54.37:080][297]OBJ SavePackage: Finished generating thumbnails for package [/Game/Keiran/Blueprints/BP_Sink]
+[2026.02.09-11.54.37:085][297]LogSavePackage: Moving output files for package: /Game/Keiran/Blueprints/BP_Sink
+[2026.02.09-11.54.37:086][297]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/BP_Sink5DE76F094BC8D6435D7D3BBE2217643B.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Blueprints/BP_Sink.uasset'
+[2026.02.09-11.54.37:102][297]LogFileHelpers: InternalPromptForCheckoutAndSave took 118.494 ms (total: 1.83 sec)
+[2026.02.09-11.54.37:191][297]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.54.37:191][297]LogContentValidation: Enabled validators:
+[2026.02.09-11.54.37:191][297]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.54.37:191][297]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.54.37:191][297]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.54.37:191][297]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.54.37:191][297]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.54.37:191][297]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.54.37:191][297]AssetCheck: /Game/Keiran/Blueprints/BP_Sink Validating asset
+[2026.02.09-11.54.38:586][380]LogSlate: Window 'BP_Sink' being destroyed
+[2026.02.09-11.54.38:593][380]LogSlate: Window 'BP_Sink' being destroyed
+[2026.02.09-11.54.38:597][380]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2026.02.09-11.54.38:597][380]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.02.09-11.54.38:647][380]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2026.02.09-11.54.47:800][890]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.02.09-11.54.47:909][890]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2026.02.09-11.54.47:917][890]LogSavePackage: Moving output files for package: /Game/Keiran/Levels/Keiran_Sublevel
+[2026.02.09-11.54.47:919][890]LogSavePackage: Moving '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Saved/Keiran_Sublevel258414E247B0E92BAB45CF822E4ACABA.tmp' to '../../../../../Users/kiera/OneDrive/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Keiran/Levels/Keiran_Sublevel.umap'
+[2026.02.09-11.54.47:921][890]LogFileHelpers: Saving map 'Keiran_Sublevel' took 0.034
+[2026.02.09-11.54.47:938][890]LogFileHelpers: InternalPromptForCheckoutAndSave took 137.698 ms (total: 1.96 sec)
+[2026.02.09-11.54.48:019][890]LogContentValidation: Display: Starting to validate 1 assets
+[2026.02.09-11.54.48:019][890]LogContentValidation: Enabled validators:
+[2026.02.09-11.54.48:019][890]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.02.09-11.54.48:019][890]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.02.09-11.54.48:019][890]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.02.09-11.54.48:019][890]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.02.09-11.54.48:019][890]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.02.09-11.54.48:019][890]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.02.09-11.54.48:019][890]AssetCheck: /Game/Keiran/Levels/Keiran_Sublevel Validating asset
+[2026.02.09-11.55.03:044][ 68]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2447.290039
+[2026.02.09-11.55.04:046][ 71]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.02.09-11.55.04:046][ 71]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2447.956055, Update Interval: 341.568054
