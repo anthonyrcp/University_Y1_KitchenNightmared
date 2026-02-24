@@ -5,9 +5,6 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"C:/Users/Maeve/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Maeve/UI/W_HUD.uasset",
-				"C:/Users/Maeve/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/Maeve_Sublevel.umap",
-				"C:/Users/Maeve/Documents/GitHub/University_Y1_KitchenNightmared/KitchenNightmared/Content/MasterLevel.umap",
 				"C:/Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Kieran/Levels/Keiran_Sublevel.umap",
 				"C:/Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Kieran/Blueprints/BP_Sink.uasset",
 				"C:/Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Kieran/Blueprints/BP_Oven.uasset",
