@@ -13168,3 +13168,561 @@ Are you sure?
 [2026.03.16-01.32.52:164][386]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.03.16-01.32.52:164][386]AssetCheck: /Game/GameTest/Map_Test Validating asset
 [2026.03.16-01.33.06:690][555]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.03.16-01.34.24:012][578]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.03.16-01.34.25:272][649]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.03.16-01.34.25:279][649]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.34.25:345][649]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard] ([2] browsable assets)...
+[2026.03.16-01.34.25:345][649]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard]
+[2026.03.16-01.34.25:360][649]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard
+[2026.03.16-01.34.25:361][649]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Hazard9160B34C40F8EA8B3A6ED28F6A992B59.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.uasset'
+[2026.03.16-01.34.25:369][649]LogFileHelpers: InternalPromptForCheckoutAndSave took 90.329 ms (total: 8.59 sec)
+[2026.03.16-01.34.25:439][649]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.34.25:439][649]LogContentValidation: Enabled validators:
+[2026.03.16-01.34.25:439][649]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.34.25:439][649]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.34.25:439][649]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.34.25:439][649]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.34.25:439][649]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.34.25:439][649]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.34.25:439][649]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard Validating asset
+[2026.03.16-01.34.49:201][358]LogEditorTransaction: Undo Rename Variable
+[2026.03.16-01.35.02:249][293]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.03.16-01.35.08:486][718]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.03.16-01.35.19:083][417]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19799.216797
+[2026.03.16-01.35.19:247][428]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.03.16-01.35.19:247][428]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19799.363281, Update Interval: 305.744202
+[2026.03.16-01.35.26:510][965]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.03.16-01.35.27:700][ 33]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2026.03.16-01.35.27:707][ 33]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.35.27:758][ 33]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle] ([2] browsable assets)...
+[2026.03.16-01.35.27:758][ 33]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle]
+[2026.03.16-01.35.27:772][ 33]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle
+[2026.03.16-01.35.27:773][ 33]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Obstacle7F7BD33F4DAEDCDF89F71FA110819E3D.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle.uasset'
+[2026.03.16-01.35.27:774][ 33]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard] ([2] browsable assets)...
+[2026.03.16-01.35.27:774][ 33]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard]
+[2026.03.16-01.35.27:790][ 33]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard
+[2026.03.16-01.35.27:790][ 33]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Hazard9337730B491D0F3DC0CCC1BA606BDCE2.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.uasset'
+[2026.03.16-01.35.27:799][ 33]LogFileHelpers: InternalPromptForCheckoutAndSave took 93.016 ms (total: 8.69 sec)
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: Display: Starting to validate 2 assets
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: Enabled validators:
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.35.27:833][ 33]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.35.27:833][ 33]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle Validating asset
+[2026.03.16-01.35.27:833][ 33]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard Validating asset
+[2026.03.16-01.35.35:044][590]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.03.16-01.35.36:642][743]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.03.16-01.35.36:675][743]LogStreaming: Display: FlushAsyncLoading(937): 1 QueuedPackages, 0 AsyncPackages
+[2026.03.16-01.35.36:675][743]LogPlayLevel: Creating play world package: /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.35.36:681][743]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006135s)
+[2026.03.16-01.35.36:681][743]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/GameTest/Map_Test.Map_Test to /Game/GameTest/UEDPIE_0_Map_Test.Map_Test (0.006192s)
+[2026.03.16-01.35.36:700][743]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.03.16-01.35.36:702][743]LogChaosDD: Creating Chaos Debug Draw Scene for world Map_Test
+[2026.03.16-01.35.36:702][743]LogPlayLevel: PIE: World Init took: (0.001524s)
+[2026.03.16-01.35.36:704][743]LogAudio: Display: Creating Audio Device:                 Id: 181, Scope: Unique, Realtime: True
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.03.16-01.35.36:704][743]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.03.16-01.35.36:704][743]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.03.16-01.35.36:704][743]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.03.16-01.35.36:704][743]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.03.16-01.35.36:704][743]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.03.16-01.35.36:707][743]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.03.16-01.35.36:733][743]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.03.16-01.35.36:734][743]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.03.16-01.35.36:734][743]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.03.16-01.35.36:734][743]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.03.16-01.35.36:734][743]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=181
+[2026.03.16-01.35.36:734][743]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=181
+[2026.03.16-01.35.36:736][743]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=181
+[2026.03.16-01.35.36:736][743]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=181
+[2026.03.16-01.35.36:736][743]LogInit: FAudioDevice initialized with ID 181.
+[2026.03.16-01.35.36:737][743]LogAudio: Display: Audio Device (ID: 181) registered with world 'Map_Test'.
+[2026.03.16-01.35.36:737][743]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 181
+[2026.03.16-01.35.36:739][743]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.03.16-01.35.36:746][743]LogWorld: Bringing World /Game/GameTest/UEDPIE_0_Map_Test.Map_Test up for play (max tick rate 0) at 2026.03.16-01.35.36
+[2026.03.16-01.35.36:746][743]LogWorld: Bringing up level for play took: 0.006397
+[2026.03.16-01.35.36:749][743]LogOnline: OSS: Created online subsystem instance for: :Context_234
+[2026.03.16-01.35.36:755][743]PIE: Server logged in
+[2026.03.16-01.35.36:756][743]PIE: Play in editor total start time 0.114 seconds.
+[2026.03.16-01.35.47:745][825]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.35.47:745][825]LogWorld: BeginTearingDown for /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.35.47:745][825]LogWorld: UWorld::CleanupWorld for Map_Test, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.35.47:748][825]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.35.47:786][825]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.03.16-01.35.47:789][825]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.35.47:806][825]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.35.47:807][825]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 181
+[2026.03.16-01.35.47:807][825]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=181
+[2026.03.16-01.35.47:809][825]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=181
+[2026.03.16-01.35.47:817][825]LogUObjectHash: Compacting FUObjectHashTables data took   1.22ms
+[2026.03.16-01.35.47:854][826]LogPlayLevel: Display: Destroying online subsystem :Context_234
+[2026.03.16-01.35.49:198][965]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.03.16-01.35.56:282][777]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Hunter/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter
+[2026.03.16-01.35.56:282][777]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_54
+[2026.03.16-01.37.20:105][994]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.03.16-01.37.21:402][ 92]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2026.03.16-01.37.21:408][ 92]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.37.21:465][ 92]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager] ([2] browsable assets)...
+[2026.03.16-01.37.21:466][ 92]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager]
+[2026.03.16-01.37.21:478][ 92]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager
+[2026.03.16-01.37.21:479][ 92]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnVolumeManagerAA3FF8C34574FDCEEDBFB797F5962898.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager.uasset'
+[2026.03.16-01.37.21:488][ 92]LogFileHelpers: InternalPromptForCheckoutAndSave took 80.346 ms (total: 8.77 sec)
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: Enabled validators:
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.37.21:544][ 92]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.37.21:544][ 92]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager Validating asset
+[2026.03.16-01.37.27:954][618]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2026.03.16-01.37.29:221][715]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.03.16-01.37.29:227][715]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.37.29:269][715]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager] ([2] browsable assets)...
+[2026.03.16-01.37.29:269][715]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager]
+[2026.03.16-01.37.29:282][715]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager
+[2026.03.16-01.37.29:282][715]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnVolumeManager7EAD418F4CE23B84E910F5BC8DD70DC2.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager.uasset'
+[2026.03.16-01.37.29:290][715]LogFileHelpers: InternalPromptForCheckoutAndSave took 63.471 ms (total: 8.83 sec)
+[2026.03.16-01.37.29:349][715]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.37.29:349][715]LogContentValidation: Enabled validators:
+[2026.03.16-01.37.29:349][715]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.37.29:349][715]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.37.29:349][715]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.37.29:349][715]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.37.29:349][715]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.37.29:349][715]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.37.29:349][715]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/BP_SpawnVolumeManager Validating asset
+[2026.03.16-01.37.59:197][158]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/Base/BP_SpawnerVolume_Base.BP_SpawnerVolume_Base
+[2026.03.16-01.37.59:197][158]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_55
+[2026.03.16-01.38.56:499][ 76]LogWorld: UWorld::CleanupWorld for World_55, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.38.56:499][ 76]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.38.56:622][ 76]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.03.16-01.39.00:336][359]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.03.16-01.39.01:773][444]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.03.16-01.39.16:182][522]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2026.03.16-01.39.17:607][598]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.03.16-01.39.24:955][123]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.03.16-01.39.24:955][123]LogWorld: UWorld::CleanupWorld for World_54, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.39.24:955][123]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.39.25:157][123]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2026.03.16-01.40.35:167][259]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.03.16-01.40.42:033][835]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.40.42:099][835]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard] ([2] browsable assets)...
+[2026.03.16-01.40.42:099][835]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard]
+[2026.03.16-01.40.42:115][835]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard
+[2026.03.16-01.40.42:116][835]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Hazard615833D746C303401AED9D985F308700.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.uasset'
+[2026.03.16-01.40.42:124][835]LogFileHelpers: InternalPromptForCheckoutAndSave took 90.916 ms (total: 8.92 sec)
+[2026.03.16-01.40.42:198][835]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.40.42:198][835]LogContentValidation: Enabled validators:
+[2026.03.16-01.40.42:198][835]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.40.42:198][835]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.40.42:198][835]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.40.42:198][835]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.40.42:198][835]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.40.42:198][835]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.40.42:199][835]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard Validating asset
+[2026.03.16-01.40.42:889][896]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.03.16-01.40.42:889][896]LogWorld: UWorld::CleanupWorld for World_21, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.40.42:889][896]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.40.43:061][896]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2026.03.16-01.40.56:292][ 38]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 20136.720703
+[2026.03.16-01.40.56:423][ 51]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.03.16-01.40.56:423][ 51]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 20136.841797, Update Interval: 303.925903
+[2026.03.16-01.41.22:300][335]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2026.03.16-01.41.22:861][380]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.41.22:906][380]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle] ([2] browsable assets)...
+[2026.03.16-01.41.22:906][380]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle]
+[2026.03.16-01.41.22:919][380]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle
+[2026.03.16-01.41.22:920][380]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Obstacle87F7CF864A0C9B15F535C59C795CC01B.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle.uasset'
+[2026.03.16-01.41.22:929][380]LogFileHelpers: InternalPromptForCheckoutAndSave took 68.578 ms (total: 8.99 sec)
+[2026.03.16-01.41.22:972][380]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.41.22:972][380]LogContentValidation: Enabled validators:
+[2026.03.16-01.41.22:972][380]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.41.22:972][380]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.41.22:972][380]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.41.22:972][380]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.41.22:972][380]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.41.22:972][380]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.41.22:972][380]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Obstacle Validating asset
+[2026.03.16-01.41.23:690][443]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.03.16-01.41.23:690][443]LogWorld: UWorld::CleanupWorld for World_18, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.41.23:690][443]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.41.23:851][443]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2026.03.16-01.41.25:997][627]LogSlate: Window 'BP_SpawnVolumeManager' being destroyed
+[2026.03.16-01.41.26:009][627]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.03.16-01.41.26:009][627]LogWorld: UWorld::CleanupWorld for World_41, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.41.26:009][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.41.26:094][627]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2026.03.16-01.41.27:518][773]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.03.16-01.41.28:350][863]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.03.16-01.41.28:350][863]LogStreaming: Display: FlushAsyncLoading(939): 1 QueuedPackages, 0 AsyncPackages
+[2026.03.16-01.41.28:350][863]LogPlayLevel: Creating play world package: /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.41.28:355][863]LogPlayLevel: PIE: StaticDuplicateObject took: (0.005174s)
+[2026.03.16-01.41.28:355][863]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/GameTest/Map_Test.Map_Test to /Game/GameTest/UEDPIE_0_Map_Test.Map_Test (0.005207s)
+[2026.03.16-01.41.28:371][863]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2026.03.16-01.41.28:374][863]LogChaosDD: Creating Chaos Debug Draw Scene for world Map_Test
+[2026.03.16-01.41.28:375][863]LogPlayLevel: PIE: World Init took: (0.001435s)
+[2026.03.16-01.41.28:376][863]LogAudio: Display: Creating Audio Device:                 Id: 182, Scope: Unique, Realtime: True
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.03.16-01.41.28:376][863]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.03.16-01.41.28:376][863]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.03.16-01.41.28:376][863]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.03.16-01.41.28:376][863]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.03.16-01.41.28:376][863]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.03.16-01.41.28:378][863]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.03.16-01.41.28:402][863]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.03.16-01.41.28:402][863]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.03.16-01.41.28:402][863]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.03.16-01.41.28:402][863]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.03.16-01.41.28:404][863]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=182
+[2026.03.16-01.41.28:404][863]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=182
+[2026.03.16-01.41.28:406][863]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=182
+[2026.03.16-01.41.28:406][863]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=182
+[2026.03.16-01.41.28:406][863]LogInit: FAudioDevice initialized with ID 182.
+[2026.03.16-01.41.28:406][863]LogAudio: Display: Audio Device (ID: 182) registered with world 'Map_Test'.
+[2026.03.16-01.41.28:406][863]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 182
+[2026.03.16-01.41.28:409][863]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.03.16-01.41.28:415][863]LogWorld: Bringing World /Game/GameTest/UEDPIE_0_Map_Test.Map_Test up for play (max tick rate 0) at 2026.03.16-01.41.28
+[2026.03.16-01.41.28:416][863]LogWorld: Bringing up level for play took: 0.006277
+[2026.03.16-01.41.28:418][863]LogOnline: OSS: Created online subsystem instance for: :Context_237
+[2026.03.16-01.41.28:424][863]PIE: Server logged in
+[2026.03.16-01.41.28:425][863]PIE: Play in editor total start time 0.077 seconds.
+[2026.03.16-01.41.30:185][ 37]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.41.30:186][ 37]LogWorld: BeginTearingDown for /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.41.30:186][ 37]LogWorld: UWorld::CleanupWorld for Map_Test, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.41.30:187][ 37]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.41.30:190][ 37]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.03.16-01.41.30:193][ 37]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.41.30:211][ 37]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.41.30:212][ 37]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 182
+[2026.03.16-01.41.30:212][ 37]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=182
+[2026.03.16-01.41.30:214][ 37]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=182
+[2026.03.16-01.41.30:222][ 37]LogUObjectHash: Compacting FUObjectHashTables data took   1.22ms
+[2026.03.16-01.41.30:257][ 38]LogPlayLevel: Display: Destroying online subsystem :Context_237
+[2026.03.16-01.41.30:626][ 81]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.03.16-01.41.30:634][ 81]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.03.16-01.41.30:634][ 81]LogStreaming: Display: FlushAsyncLoading(941): 1 QueuedPackages, 0 AsyncPackages
+[2026.03.16-01.41.30:634][ 81]LogPlayLevel: Creating play world package: /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.41.30:639][ 81]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004582s)
+[2026.03.16-01.41.30:639][ 81]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/GameTest/Map_Test.Map_Test to /Game/GameTest/UEDPIE_0_Map_Test.Map_Test (0.004612s)
+[2026.03.16-01.41.30:654][ 81]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.03.16-01.41.30:657][ 81]LogChaosDD: Creating Chaos Debug Draw Scene for world Map_Test
+[2026.03.16-01.41.30:658][ 81]LogPlayLevel: PIE: World Init took: (0.001312s)
+[2026.03.16-01.41.30:659][ 81]LogAudio: Display: Creating Audio Device:                 Id: 183, Scope: Unique, Realtime: True
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.03.16-01.41.30:659][ 81]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.03.16-01.41.30:659][ 81]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.03.16-01.41.30:659][ 81]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.03.16-01.41.30:659][ 81]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.03.16-01.41.30:659][ 81]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.03.16-01.41.30:661][ 81]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.03.16-01.41.30:684][ 81]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.03.16-01.41.30:684][ 81]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.03.16-01.41.30:684][ 81]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.03.16-01.41.30:684][ 81]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.03.16-01.41.30:685][ 81]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=183
+[2026.03.16-01.41.30:685][ 81]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=183
+[2026.03.16-01.41.30:687][ 81]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=183
+[2026.03.16-01.41.30:687][ 81]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=183
+[2026.03.16-01.41.30:687][ 81]LogInit: FAudioDevice initialized with ID 183.
+[2026.03.16-01.41.30:687][ 81]LogAudio: Display: Audio Device (ID: 183) registered with world 'Map_Test'.
+[2026.03.16-01.41.30:687][ 81]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 183
+[2026.03.16-01.41.30:690][ 81]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.03.16-01.41.30:696][ 81]LogWorld: Bringing World /Game/GameTest/UEDPIE_0_Map_Test.Map_Test up for play (max tick rate 0) at 2026.03.16-01.41.30
+[2026.03.16-01.41.30:696][ 81]LogWorld: Bringing up level for play took: 0.005864
+[2026.03.16-01.41.30:699][ 81]LogOnline: OSS: Created online subsystem instance for: :Context_238
+[2026.03.16-01.41.30:706][ 81]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.03.16-01.41.30:706][ 81]PIE: Server logged in
+[2026.03.16-01.41.30:707][ 81]PIE: Play in editor total start time 0.074 seconds.
+[2026.03.16-01.41.45:436][647]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.41.45:436][647]LogWorld: BeginTearingDown for /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.41.45:436][647]LogWorld: UWorld::CleanupWorld for Map_Test, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.41.45:437][647]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.41.45:441][647]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.03.16-01.41.45:444][647]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.41.45:462][647]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.41.45:462][647]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 183
+[2026.03.16-01.41.45:462][647]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=183
+[2026.03.16-01.41.45:464][647]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=183
+[2026.03.16-01.41.45:473][647]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.03.16-01.41.45:513][648]LogPlayLevel: Display: Destroying online subsystem :Context_238
+[2026.03.16-01.42.00:758][125]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.03.16-01.42.00:758][125]LogStreaming: Display: FlushAsyncLoading(943): 1 QueuedPackages, 0 AsyncPackages
+[2026.03.16-01.42.00:758][125]LogPlayLevel: Creating play world package: /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.42.00:762][125]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004752s)
+[2026.03.16-01.42.00:762][125]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/GameTest/Map_Test.Map_Test to /Game/GameTest/UEDPIE_0_Map_Test.Map_Test (0.004784s)
+[2026.03.16-01.42.00:779][125]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.03.16-01.42.00:786][125]LogChaosDD: Creating Chaos Debug Draw Scene for world Map_Test
+[2026.03.16-01.42.00:787][125]LogPlayLevel: PIE: World Init took: (0.001285s)
+[2026.03.16-01.42.00:787][125]LogAudio: Display: Creating Audio Device:                 Id: 184, Scope: Unique, Realtime: True
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.03.16-01.42.00:787][125]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.03.16-01.42.00:787][125]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.03.16-01.42.00:787][125]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.03.16-01.42.00:787][125]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.03.16-01.42.00:787][125]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.03.16-01.42.00:789][125]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.03.16-01.42.00:814][125]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.03.16-01.42.00:814][125]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.03.16-01.42.00:814][125]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.03.16-01.42.00:814][125]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.03.16-01.42.00:815][125]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=184
+[2026.03.16-01.42.00:815][125]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=184
+[2026.03.16-01.42.00:817][125]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=184
+[2026.03.16-01.42.00:817][125]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=184
+[2026.03.16-01.42.00:817][125]LogInit: FAudioDevice initialized with ID 184.
+[2026.03.16-01.42.00:817][125]LogAudio: Display: Audio Device (ID: 184) registered with world 'Map_Test'.
+[2026.03.16-01.42.00:817][125]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 184
+[2026.03.16-01.42.00:820][125]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.03.16-01.42.00:826][125]LogWorld: Bringing World /Game/GameTest/UEDPIE_0_Map_Test.Map_Test up for play (max tick rate 0) at 2026.03.16-01.42.00
+[2026.03.16-01.42.00:826][125]LogWorld: Bringing up level for play took: 0.006447
+[2026.03.16-01.42.00:829][125]LogOnline: OSS: Created online subsystem instance for: :Context_239
+[2026.03.16-01.42.00:836][125]PIE: Server logged in
+[2026.03.16-01.42.00:837][125]PIE: Play in editor total start time 0.079 seconds.
+[2026.03.16-01.42.06:497][534]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.42.06:497][534]LogWorld: BeginTearingDown for /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.42.06:497][534]LogWorld: UWorld::CleanupWorld for Map_Test, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.06:498][534]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.06:502][534]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.03.16-01.42.06:506][534]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.06:525][534]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.03.16-01.42.06:525][534]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 184
+[2026.03.16-01.42.06:525][534]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=184
+[2026.03.16-01.42.06:528][534]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=184
+[2026.03.16-01.42.06:533][534]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.42.06:536][534]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.03.16-01.42.06:597][535]LogPlayLevel: Display: Destroying online subsystem :Context_239
+[2026.03.16-01.42.07:976][676]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.03.16-01.42.07:982][676]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.42.08:088][676]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.03.16-01.42.08:110][676]LogSavePackage: Moving output files for package: /Game/GameTest/Map_Test
+[2026.03.16-01.42.08:111][676]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/Map_Test99D6F8574FDB9C89F12CEC8436A29084.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/GameTest/Map_Test.umap'
+[2026.03.16-01.42.08:125][676]LogFileHelpers: Saving map 'Map_Test' took 0.079
+[2026.03.16-01.42.08:131][676]LogFileHelpers: InternalPromptForCheckoutAndSave took 149.779 ms (total: 9.14 sec)
+[2026.03.16-01.42.08:176][676]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.42.08:176][676]LogContentValidation: Enabled validators:
+[2026.03.16-01.42.08:176][676]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.42.08:176][676]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.42.08:176][676]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.42.08:176][676]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.42.08:176][676]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.42.08:176][676]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.42.08:176][676]AssetCheck: /Game/GameTest/Map_Test Validating asset
+[2026.03.16-01.42.18:424][810]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.BP_SpawnerVolume_Hazard
+[2026.03.16-01.42.18:424][810]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_56
+[2026.03.16-01.42.32:957][416]LogSlate: Window 'Color Picker' being destroyed
+[2026.03.16-01.42.38:417][829]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.03.16-01.42.39:012][861]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.42.39:068][861]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard] ([2] browsable assets)...
+[2026.03.16-01.42.39:068][861]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard]
+[2026.03.16-01.42.39:084][861]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard
+[2026.03.16-01.42.39:085][861]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Hazard063A96374A7CFC7C27C1D8974A93F186.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.uasset'
+[2026.03.16-01.42.39:093][861]LogFileHelpers: InternalPromptForCheckoutAndSave took 80.074 ms (total: 9.22 sec)
+[2026.03.16-01.42.39:152][861]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.42.39:152][861]LogContentValidation: Enabled validators:
+[2026.03.16-01.42.39:152][861]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.42.39:152][861]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.42.39:152][861]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.42.39:152][861]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.42.39:152][861]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.42.39:152][861]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.42.39:152][861]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard Validating asset
+[2026.03.16-01.42.43:869][193]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.03.16-01.42.44:438][225]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.42.44:470][225]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard] ([2] browsable assets)...
+[2026.03.16-01.42.44:470][225]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard]
+[2026.03.16-01.42.44:486][225]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard
+[2026.03.16-01.42.44:486][225]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Hazard78D53A1F4C9AEF3A22A3F1B999035298.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.uasset'
+[2026.03.16-01.42.44:495][225]LogFileHelpers: InternalPromptForCheckoutAndSave took 56.956 ms (total: 9.28 sec)
+[2026.03.16-01.42.44:537][225]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.42.44:537][225]LogContentValidation: Enabled validators:
+[2026.03.16-01.42.44:537][225]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.42.44:537][225]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.42.44:537][225]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.42.44:537][225]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.42.44:537][225]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.42.44:537][225]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.42.44:537][225]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard Validating asset
+[2026.03.16-01.42.46:961][397]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2026.03.16-01.42.47:488][432]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.03.16-01.42.48:109][466]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.03.16-01.42.48:161][466]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard] ([2] browsable assets)...
+[2026.03.16-01.42.48:161][466]OBJ SavePackage: Finished generating thumbnails for package [/Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard]
+[2026.03.16-01.42.48:177][466]LogSavePackage: Moving output files for package: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard
+[2026.03.16-01.42.48:178][466]LogSavePackage: Moving '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Saved/BP_SpawnerVolume_Hazard1DE21AB541FAF162363B90BD1C9776F1.tmp' to '../../../../../../Users/antho/OneDrive/Documents/GitHub/University/Year 1/KitchenNightmared/University_Y1_KitchenNightmare/KitchenNightmared/Content/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard.uasset'
+[2026.03.16-01.42.48:186][466]LogFileHelpers: InternalPromptForCheckoutAndSave took 77.757 ms (total: 9.36 sec)
+[2026.03.16-01.42.48:239][466]LogContentValidation: Display: Starting to validate 1 assets
+[2026.03.16-01.42.48:239][466]LogContentValidation: Enabled validators:
+[2026.03.16-01.42.48:239][466]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.03.16-01.42.48:239][466]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.03.16-01.42.48:239][466]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.03.16-01.42.48:239][466]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.03.16-01.42.48:239][466]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.03.16-01.42.48:239][466]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.03.16-01.42.48:239][466]AssetCheck: /Game/Anthony/GridSystem/SpawnVolume/SpawnerVolume/BP_SpawnerVolume_Hazard Validating asset
+[2026.03.16-01.42.48:704][497]LogSlate: Window 'BP_SpawnerVolume_Hazard' being destroyed
+[2026.03.16-01.42.48:714][497]LogWorld: UWorld::CleanupWorld for World_56, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.48:714][497]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.48:799][497]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2026.03.16-01.42.49:625][587]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.03.16-01.42.49:625][587]LogStreaming: Display: FlushAsyncLoading(945): 1 QueuedPackages, 0 AsyncPackages
+[2026.03.16-01.42.49:625][587]LogPlayLevel: Creating play world package: /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.42.49:630][587]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004823s)
+[2026.03.16-01.42.49:630][587]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/GameTest/Map_Test.Map_Test to /Game/GameTest/UEDPIE_0_Map_Test.Map_Test (0.004855s)
+[2026.03.16-01.42.49:646][587]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.03.16-01.42.49:647][587]LogChaosDD: Creating Chaos Debug Draw Scene for world Map_Test
+[2026.03.16-01.42.49:649][587]LogPlayLevel: PIE: World Init took: (0.001375s)
+[2026.03.16-01.42.49:649][587]LogAudio: Display: Creating Audio Device:                 Id: 185, Scope: Unique, Realtime: True
+[2026.03.16-01.42.49:649][587]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.03.16-01.42.49:649][587]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.03.16-01.42.49:649][587]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.03.16-01.42.49:650][587]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.03.16-01.42.49:650][587]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.03.16-01.42.49:650][587]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.03.16-01.42.49:650][587]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.03.16-01.42.49:650][587]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.03.16-01.42.49:650][587]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.03.16-01.42.49:650][587]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.03.16-01.42.49:650][587]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.03.16-01.42.49:652][587]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.03.16-01.42.49:676][587]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.03.16-01.42.49:677][587]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.03.16-01.42.49:677][587]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.03.16-01.42.49:677][587]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.03.16-01.42.49:677][587]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=185
+[2026.03.16-01.42.49:677][587]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=185
+[2026.03.16-01.42.49:680][587]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=185
+[2026.03.16-01.42.49:680][587]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=185
+[2026.03.16-01.42.49:680][587]LogInit: FAudioDevice initialized with ID 185.
+[2026.03.16-01.42.49:680][587]LogAudio: Display: Audio Device (ID: 185) registered with world 'Map_Test'.
+[2026.03.16-01.42.49:680][587]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 185
+[2026.03.16-01.42.49:682][587]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.03.16-01.42.49:689][587]LogWorld: Bringing World /Game/GameTest/UEDPIE_0_Map_Test.Map_Test up for play (max tick rate 0) at 2026.03.16-01.42.49
+[2026.03.16-01.42.49:689][587]LogWorld: Bringing up level for play took: 0.005984
+[2026.03.16-01.42.49:691][587]LogOnline: OSS: Created online subsystem instance for: :Context_241
+[2026.03.16-01.42.49:699][587]PIE: Server logged in
+[2026.03.16-01.42.49:700][587]PIE: Play in editor total start time 0.075 seconds.
+[2026.03.16-01.42.53:287][933]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.42.53:287][933]LogWorld: BeginTearingDown for /Game/GameTest/UEDPIE_0_Map_Test
+[2026.03.16-01.42.53:287][933]LogWorld: UWorld::CleanupWorld for Map_Test, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.53:288][933]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.53:291][933]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.03.16-01.42.53:296][933]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.53:312][933]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.03.16-01.42.53:312][933]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 185
+[2026.03.16-01.42.53:312][933]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=185
+[2026.03.16-01.42.53:314][933]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=185
+[2026.03.16-01.42.53:322][933]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.03.16-01.42.53:380][934]LogPlayLevel: Display: Destroying online subsystem :Context_241
+[2026.03.16-01.42.55:258][129]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.03.16-01.42.57:250][348]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.03.16-01.42.57:309][348]LogStall: Shutdown...
+[2026.03.16-01.42.57:309][348]LogStall: Shutdown complete.
+[2026.03.16-01.42.57:367][348]LogSlate: Window 'KitchenNightmared - Unreal Editor' being destroyed
+[2026.03.16-01.42.57:829][349]Cmd: QUIT_EDITOR
+[2026.03.16-01.42.57:830][349]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.03.16-01.42.57:840][349]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.03.16-01.42.57:840][349]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.03.16-01.42.57:840][349]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.03.16-01.42.57:842][349]LogWorld: UWorld::CleanupWorld for Map_Test, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:842][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:860][349]LogStylusInput: Shutting down StylusInput subsystem.
+[2026.03.16-01.42.57:867][349]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.03.16-01.42.57:879][349]LogWorld: UWorld::CleanupWorld for World_15, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:879][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:882][349]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:882][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:885][349]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:885][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:887][349]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:887][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:889][349]LogWorld: UWorld::CleanupWorld for World_23, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:889][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:892][349]LogWorld: UWorld::CleanupWorld for World_22, bSessionEnded=true, bCleanupResources=true
+[2026.03.16-01.42.57:892][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.03.16-01.42.57:901][349]LogStudioTelemetry: Ended StudioTelemetry Session
+[2026.03.16-01.42.57:904][349]LogAnalytics: Display: [UEEditor.Rocket.Release] Destroying ET Analytics provider
+[2026.03.16-01.42.57:904][349]LogAnalytics: Display: [UEEditor.Rocket.Release] Ended ET Analytics provider session
+[2026.03.16-01.42.57:905][349]LogAnalytics: Display: [UEEditor.Rocket.Release] Destroyed ET Analytics provider
+[2026.03.16-01.42.58:784][349]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.03.16-01.42.58:784][349]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.03.16-01.42.58:784][349]LogAudio: Display: Audio Device unregistered from world 'Map_Test'.
+[2026.03.16-01.42.58:784][349]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.03.16-01.42.58:784][349]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2026.03.16-01.42.58:788][349]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1
+[2026.03.16-01.42.58:804][349]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.03.16-01.42.58:804][349]LogAudio: Display: Audio Device Manager Shutdown
+[2026.03.16-01.42.58:804][349]LogWindowsTextInputMethodSystem: Activated input method: English (United Kingdom) - (Keyboard).
+[2026.03.16-01.42.58:808][349]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.03.16-01.42.58:810][349]LogExit: Preparing to exit.
+[2026.03.16-01.42.58:861][349]LogUObjectHash: Compacting FUObjectHashTables data took   2.72ms
+[2026.03.16-01.42.58:902][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:902][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:904][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_null_above_selected_PY.add_null_above_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:904][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:904][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_all' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_x' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_y' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_z' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_scale' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_name_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/set_bone_reference_pose_PY.set_bone_reference_pose' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/ControlRigWorkflows/workflow_fbik_import_ik_rig_PY.import_ik_rig_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.58:905][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.03.16-01.42.59:726][349]LogEditorDataStorage: Deinitializing
+[2026.03.16-01.42.59:989][349]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.03.16-01.43.00:060][349]LogExit: Editor shut down
+[2026.03.16-01.43.00:069][349]LogExit: Transaction tracking system shut down
+[2026.03.16-01.43.00:560][349]LogCore: Error: PropertyBag: Expecting RefCount to be zero on destructor, but it is 23.
+[2026.03.16-01.43.00:586][349]LogExit: Object subsystem successfully closed.
+[2026.03.16-01.43.00:684][349]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.03.16-01.43.00:988][349]LogMemoryProfiler: Shutdown
+[2026.03.16-01.43.00:990][349]LogNetworkingProfiler: Shutdown
+[2026.03.16-01.43.00:990][349]LoadingProfiler: Shutdown
+[2026.03.16-01.43.00:991][349]LogTimingProfiler: Shutdown
+[2026.03.16-01.43.01:542][349]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.03.16-01.43.01:553][349]LogStudioTelemetry: Display: Shutdown StudioTelemetry Module
+[2026.03.16-01.43.01:553][349]LogNFORDenoise: NFORDenoise function shutting down
+[2026.03.16-01.43.01:555][349]RenderDocPlugin: plugin has been unloaded.
+[2026.03.16-01.43.01:584][349]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.03.16-01.43.01:584][349]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B95FDFE9F-4E0E-E8DB-AF3E-93AC7ACB7FE8%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.5.4-40574608%2B%2B%2BUE5%2BRelease-5.5&UserID=e53e0e81438880605dcac3bb120ad2e4%7C0140d69301e046a8a9c69d61de09e5df%7C5207e210-7c9c-4ebd-9199-e8cd7f021829&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.03.16-01.43.02:146][349]LogEOSSDK: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.03.16-01.43.02:155][349]LogXGEController: Cleaning working directory: C:/Users/antho/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2026.03.16-01.43.02:168][349]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2026.03.16-01.43.02:168][349]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2026.03.16-01.43.02:168][349]LogPakFile: Destroying PakPlatformFile
+[2026.03.16-01.43.02:862][349]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.03.16-01.43.02:915][349]LogExit: Exiting.
+[2026.03.16-01.43.02:942][349]Log file closed, 03/16/26 01:43:02
